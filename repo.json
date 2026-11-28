@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-mysekai-talk-release-016-020",
+  "kind": "mysekai_talk_release",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-mysekai-talk-release-016-020/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-mysekai-talk-release-016-020/",
+  "status": "ready"
+}
